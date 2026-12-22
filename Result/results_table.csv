@@ -1,0 +1,4 @@
+protocol,RF_basic_accuracy,RF_basic_macroF1,RF_physics_accuracy,RF_physics_macroF1,RF_scale_free_accuracy,RF_scale_free_macroF1,RF_defect_only_accuracy,RF_defect_only_macroF1
+1. Random windows (misleading),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%,87.5%,86.0%
+2. Cross-load (unseen load),99.3% +/- 1.2,99.4% +/- 1.0,99.8% +/- 0.3,99.8% +/- 0.3,99.6% +/- 0.7,99.7% +/- 0.6,82.1% +/- 7.7,79.3% +/- 8.0
+3. Leave-one-severity-out (unseen fault size),38.0% +/- 17.9,43.5% +/- 13.8,54.8% +/- 32.1,56.3% +/- 30.7,41.0% +/- 17.5,46.5% +/- 15.1,52.1% +/- 15.5,49.0% +/- 17.1

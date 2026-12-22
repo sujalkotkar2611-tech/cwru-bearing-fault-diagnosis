@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+joblib
+streamlit
+# only needed for the optional --cnn step (install from https://pytorch.org):
+# torch
