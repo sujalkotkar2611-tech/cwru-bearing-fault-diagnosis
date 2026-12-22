@@ -63,6 +63,8 @@ With the basic set at 0.007", Outer Race recall is 0%.
 
 ![Accuracy by test type](images/chart_protocol_comparison.png)
 
+Bars for test 3 are averages over three folds. For the physics set the folds range from 26.5% to 99.7%.
+
 ![Envelope spectra per class with defect frequencies](images/envelope_examples.png)
 
 ![Confusion matrix, unseen fault size](images/confusion_cross_severity.png)
